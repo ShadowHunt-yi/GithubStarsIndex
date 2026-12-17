@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-16 08:38 UTC · Total: 78
+> Updated: 2026-12-17 00:11 UTC · Total: 78
 
 ---
 
@@ -99,7 +99,7 @@
 ## t8y2/dbx
 
 > [!info]
-> ⭐ 33,492 · Rust · 2026-12-16  
+> ⭐ 33,568 · Rust · 2026-12-16  
 > [GitHub](https://github.com/t8y2/dbx) · [Website](https://dbxio.com)  
 > `#ai` `#cli` `#clickhouse` `#database` `#database-client` `#database-management` `#docker` `#gui` `#mcp` `#mongodb` `#mysql` `#postgresql` `#redis` `#rust` `#sql-server` `#sqlite` `#tauri` `#vue` 
 > Generation failed
@@ -119,7 +119,7 @@
 ## QingYunA/answer-me-with-html
 
 > [!info]
-> ⭐ 6,988 · JavaScript · 2026-12-15  
+> ⭐ 6,993 · JavaScript · 2026-12-16  
 > [GitHub](https://github.com/QingYunA/answer-me-with-html) · [Website](https://answer-me-with-html.com/)  
 > `#agent-skill` `#ai-agent` `#claude-code` `#claude-code-skill` `#claude-skill` `#claude-skills` `#cli` `#diagram` `#dsh-plugin` `#explainer` `#html` `#llm` `#ste100` 
 > Generation failed
@@ -129,7 +129,7 @@
 ## Lin-arm/GKD_subscription
 
 > [!info]
-> ⭐ 8,279 · TypeScript · 2026-12-16  
+> ⭐ 8,286 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/Lin-arm/GKD_subscription)  
 > `#ad` `#gkd` `#gkd-subscription` `#subscription` 
 > Generation failed
@@ -139,7 +139,7 @@
 ## vastsa/PI-Desktop
 
 > [!info]
-> ⭐ 8,594 · TypeScript · 2026-12-16  
+> ⭐ 8,604 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/vastsa/PI-Desktop) · [Website](https://www.aiuo.net)  
 > `#ai-agent` `#coding-agent` `#desktop-app` `#electron` `#global` `#i18n` `#local-first` `#mcp` `#pi` `#pi-agent` `#pi-desktop` `#plugins` `#react` `#rust` `#typescript` 
 > Generation failed
@@ -149,7 +149,7 @@
 ## boyang-hu/website-rebuild-skill
 
 > [!info]
-> ⭐ 1,953 · JavaScript · 2026-11-22  
+> ⭐ 1,956 · JavaScript · 2026-11-22  
 > [GitHub](https://github.com/boyang-hu/website-rebuild-skill)  
 > `#agent-skills` `#ai-agents` `#claude` `#claude-code` `#codex` `#reverse-engineering` `#wayback-machine` `#web-archiving` 
 > Generation failed
@@ -159,7 +159,7 @@
 ## anywhere-labs/dsh-desktop
 
 > [!info]
-> ⭐ 37,799 · TypeScript · 2026-12-16  
+> ⭐ 37,829 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/anywhere-labs/dsh-desktop) · [Website](https://dshdesktop.cn)  
 > `#cordis` `#cordis-plugin` `#deepseek` `#deepseek-harness` `#desktop` `#dsh` `#dsh-plugin` `#dsh-plugin-desktop` 
 > Generation failed
@@ -169,7 +169,7 @@
 ## deepseek-ai/deepseek-harness
 
 > [!info]
-> ⭐ 295,787 · TypeScript · 2026-12-16  
+> ⭐ 296,106 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/deepseek-ai/deepseek-harness) · [Website](https://deepseek.com/harness)  
 > `#ai-agents` `#cordis` `#dsh` `#dsh-plugin` 
 > Generation failed
@@ -179,7 +179,7 @@
 ## Loyalsoldier/clash-rules
 
 > [!info]
-> ⭐ 29,760 · N/A · 2026-12-15  
+> ⭐ 29,765 · N/A · 2026-12-16  
 > [GitHub](https://github.com/Loyalsoldier/clash-rules)  
 > `#Clash Premium` `#Network Proxy` `#Rule Sets` `#adblock` `#adguard` `#anticensorship` `#chinalist` `#clash` `#dnsmasq` `#easylist` `#geosite` `#gfw` `#gfwlist` `#proxy` `#routing` `#shadowsocks` `#ss` `#ssr` `#surge` `#v2ray` 
 > This project provides rule sets (RULE-SET) specifically designed for Clash Premium kernel, including direct, proxy, and ad-blocking domain lists. Compatible with ClashX Pro, Clash for Windows, and other GUI clients. Data sources include v2ray-rules-dat and domain-list-community, with daily automatic updates and support for China IP address recognition, ideal for network traffic control and bypassing restrictions.
@@ -189,7 +189,7 @@
 ## tirth8205/code-review-graph
 
 > [!info]
-> ⭐ 33,180 · Python · 2026-12-16  
+> ⭐ 33,186 · Python · 2026-12-16  
 > [GitHub](https://github.com/tirth8205/code-review-graph) · [Website](https://code-review-graph.com)  
 > `#ai-coding` `#claude` `#claude-code` `#code-review` `#graphrag` `#incremental` `#knowledge-graph` `#llm` `#mcp` `#python` `#static-analysis` `#tree-sitter` 
 > Generation failed
@@ -199,7 +199,7 @@
 ## bojieli/ai-agent-book
 
 > [!info]
-> ⭐ 61,577 · Python · 2026-12-16  
+> ⭐ 61,620 · Python · 2026-12-16  
 > [GitHub](https://github.com/bojieli/ai-agent-book)  
 > `#agent` `#agent-memory` `#ai-agent` `#book` `#coding-agent` `#context-engineering` `#large-language-models` `#llm` `#mcp` `#multi-agent` `#multimodal` `#rag` `#reinforcement-learning` 
 > Generation failed
@@ -228,7 +228,7 @@
 ## microsoft/ai-agents-for-beginners
 
 > [!info]
-> ⭐ 83,297 · Jupyter Notebook · 2026-12-13  
+> ⭐ 83,348 · Jupyter Notebook · 2026-12-13  
 > [GitHub](https://github.com/microsoft/ai-agents-for-beginners) · [Website](https://aka.ms/ai-agents-beginners)  
 > `#AI Agents` `#Educational Course` `#提示工程` `#agentic-ai` `#agentic-framework` `#agentic-rag` `#ai-agents` `#ai-agents-framework` `#autogen` `#foundry` `#foundry-local` `#generative-ai` `#microsoft-foundry` `#semantic-kernel` 
 > Microsoft's beginner-friendly course on AI agents, featuring 12 structured lessons covering fundamentals to practical development. With support for 50+ languages and hands-on learning, it empowers developers to build autonomous AI agents for education, automation, and intelligent system applications.
@@ -257,7 +257,7 @@
 ## datawhalechina/happy-llm
 
 > [!info]
-> ⭐ 35,334 · Jupyter Notebook · 2026-12-15  
+> ⭐ 35,343 · Jupyter Notebook · 2026-12-15  
 > [GitHub](https://github.com/datawhalechina/happy-llm) · [Website](https://datawhalechina.github.io/happy-llm/)  
 > `#AI 大模型` `#Model Training` `#深度学习` `#agent` `#llm` `#rag` 
 > Happy-LLM is a free, systematic tutorial by Datawhale that delves into the core principles and training practices of large language models. It covers NLP fundamentals, Transformer architecture, pre-trained models, LLM training workflows, and advanced applications like RAG and Agent systems, with hands-on code examples for building and training an LLaMA2 model from scratch.
@@ -267,7 +267,7 @@
 ## iblogc/GithubStarsIndex
 
 > [!info]
-> ⭐ 84 · Python · 2026-12-16  
+> ⭐ 84 · Python · 2026-12-17  
 > [GitHub](https://github.com/iblogc/GithubStarsIndex) · [Website](https://stars.iblogc.com)  
 > `#AI 智能体` `#Automation Tool` `#Data Archiving` `#Knowledge Management` 
 > Automatically fetches GitHub Stars, generates AI-powered summaries and technical tags for each repo, supports incremental updates, concurrent processing, and tag normalization, with optional sync to Obsidian or deployment as a GitHub Pages static search site for efficient personal tech asset management.
@@ -287,7 +287,7 @@
 ## mintlify/starter
 
 > [!info]
-> ⭐ 1,957 · MDX · 2026-12-08  
+> ⭐ 1,956 · MDX · 2026-12-08  
 > [GitHub](https://github.com/mintlify/starter) · [Website](https://starter.mintlify.com)  
 > `#AI-Assisted Writing` `#Documentation` `#Mintlify` `#Quick Deployment` 
 > The Mintlify Starter Kit is a template for quickly setting up and deploying documentation sites, featuring guide pages, navigation, API references, and customizable components. It supports local preview via the Mintlify CLI and integrates AI-assisted writing tools for enhanced documentation workflows.
@@ -317,7 +317,7 @@
 ## oomol-lab/pdf-craft
 
 > [!info]
-> ⭐ 6,911 · Python · 2026-12-12  
+> ⭐ 6,913 · Python · 2026-12-12  
 > [GitHub](https://github.com/oomol-lab/pdf-craft) · [Website](https://pdfcraft.ai)  
 > `#DeepSeek OCR` `#Document Processing` `#PDF Conversion` `#book-digitization` `#deepseek-ocr` `#deepseek-ocr-2` `#document` `#document-processing` `#ebook` `#epub` `#epub-translation` `#markdown` `#ocr` `#pdf` `#pdf-converter` `#pdf-parser` `#pdf-to-epub` `#pdf-to-markdown` `#pdf-translation` `#python` `#scanned-pdf` `#text-extraction` `#translation` 
 > PDF Craft converts scanned book PDFs into formats like Markdown and EPUB using DeepSeek OCR for accurate text, table, and formula recognition. It runs locally without internet, auto-detects document structure, filters headers/footers, preserves footnotes and assets, and generates TOCs while maintaining readability and integrity.
@@ -337,7 +337,7 @@
 ## mtvpls/MoonTVPlus
 
 > [!info]
-> ⭐ 4,003 · TypeScript · 2026-12-02  
+> ⭐ 4,007 · TypeScript · 2026-12-02  
 > [GitHub](https://github.com/mtvpls/MoonTVPlus)  
 > `#Danmaku System` `#Media Aggregation` `#WebGPU` 
 > MoonTVPlus is an enhanced version of MoonTV v100, featuring external player support, WebGPU-based video upscaling, danmaku system, Douban comment fetching, synchronized viewing rooms, and private media libraries for an immersive streaming experience.
@@ -347,7 +347,7 @@
 ## nexmoe/VidBee
 
 > [!info]
-> ⭐ 11,340 · TypeScript · 2026-12-14  
+> ⭐ 11,340 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/nexmoe/VidBee) · [Website](https://vidbee.org)  
 > `#RSS Automation` `#Video Downloader` `#yt-dlp` `#ai-summary` `#audio-downloader` `#audio-transcription` `#cross-platform` `#downloader` `#electron` `#facebook` `#media-library` `#rss` `#speaker-diarization` `#speech-to-text` `#subtitles` `#tiktok` `#transcription` `#twitter` `#video-downloader` `#video-transcription` `#whisper` `#youtube` `#yt-dlp` 
 > VidBee is a modern open-source video downloader built with Electron and powered by yt-dlp, supporting downloads from over 1000 global websites. It features a clean UI, real-time progress tracking, download queue management, and RSS auto-download automation for seamless background fetching of new content from platforms like YouTube, TikTok, and Instagram.
@@ -377,7 +377,7 @@
 ## XIU2/TrackersListCollection
 
 > [!info]
-> ⭐ 32,551 · N/A · 2026-12-15  
+> ⭐ 32,554 · N/A · 2026-12-16  
 > [GitHub](https://github.com/XIU2/TrackersListCollection) · [Website](https://trackerslist.com)  
 > `#Aria2` `#BitTorrent` `#Network Acceleration` `#Tracker List` `#aria2` `#aria2-format-tracker` `#bittorrent` `#bittorrent-trackers` `#qbittorrent` `#torrent` `#torrent-tracker` `#tracker` `#trackers` `#trackerslist` `#utorrent` 
 > This repository provides a daily-updated list of popular BitTorrent trackers, offering four categories (best, all, HTTP(S), and non-HTTP) in multiple formats. It is optimized for use with clients like Aria2 to enhance download speeds and peer connectivity in BitTorrent networks.
@@ -387,7 +387,7 @@
 ## jdx/mise
 
 > [!info]
-> ⭐ 37,099 · Rust · 2026-12-16  
+> ⭐ 37,119 · Rust · 2026-12-17  
 > [GitHub](https://github.com/jdx/mise) · [Website](https://mise.jdx.dev)  
 > `#Dev Tools Management` `#Environment Variables` `#Task Automation` 
 > mise is a modern dev environment manager that combines tool versioning, environment variable management, and task execution. It supports switching between versions of multi-language tools (e.g., Node.js, Python, Go), auto-loads project-specific environment variables, and provides Make-like task runners for streamlined development workflows.
@@ -397,7 +397,7 @@
 ## huangxy7/jd_scripts
 
 > [!info]
-> ⭐ 239 · Python · 2026-03-18  
+> ⭐ 241 · Python · 2026-03-18  
 > [GitHub](https://github.com/huangxy7/jd_scripts)  
 > `#E-commerce Automation` `#JD.com Cashback` `#Node.js/Go` 
 > jd_scripts is a comprehensive JD.com automation toolkit enabling auto-execution of daily tasks like beans, red packets, pets, and farms. It integrates high-frequency features such as Maotai/iMaotai, Damai/12306 ticket grabbing, and Cloudflare speed testing, with Docker/NAS deployment support and WeChat push notifications for full automation.
@@ -445,7 +445,7 @@
 ## millylee/anyrouter-check-in
 
 > [!info]
-> ⭐ 1,476 · Python · 2026-12-14  
+> ⭐ 1,475 · Python · 2026-12-14  
 > [GitHub](https://github.com/millylee/anyrouter-check-in) · [Website](https://anyrouter.top/register?aff=gSsN)  
 > `#Automation Tool` `#Check-In System` `#Multi-Account Management` `#网页爬虫` `#agentrouter` `#anyrouter` `#check-in` `#claude-code` `#claudecode` `#codex` `#newapi` `#oneapi` 
 > A multi-account auto check-in tool for AnyRouter and AgentRouter platforms, compatible with NewAPI/OneAPI architectures. Uses GitHub Actions for scheduled automation, supports parallel account processing, WAF bypass, and notification alerts with flexible configuration.
@@ -455,7 +455,7 @@
 ## jingyaogong/minimind
 
 > [!info]
-> ⭐ 77,151 · Python · 2026-12-15  
+> ⭐ 77,219 · Python · 2026-12-16  
 > [GitHub](https://github.com/jingyaogong/minimind) · [Website](https://jingyaogong.github.io/minimind)  
 > `#AI Large Language Model` `#Lightweight LLM` `#PyTorch` `#Train From Scratch` `#artificial-intelligence` `#large-language-model` 
 > MiniMind is an ultra-lightweight LLM trained from scratch with only 26M parameters in 2 hours at a cost of $0.3. It provides full open-source code for pretraining, SFT, LoRA, DPO, and RLHF (PPO/GRPO), all reimplemented in native PyTorch without high-level abstractions. With multi-modal extension (MiniMind-V), it enables easy replication on consumer GPUs, serving as an educational entry point into LLM internals.
@@ -465,7 +465,7 @@
 ## beck-8/subs-check
 
 > [!info]
-> ⭐ 5,332 · Go · 2026-12-06  
+> ⭐ 5,333 · Go · 2026-12-06  
 > [GitHub](https://github.com/beck-8/subs-check) · [Website](https://t.me/subs_check)  
 > `#Automated Testing` `#Network Tools` `#Subscription Management` `#clash` `#mihomo` `#v2ray` 
 > A comprehensive subscription management tool for merging, testing, renaming, and converting proxy nodes into various formats, featuring speed tests, streaming detection, web UI, and extensive notification support with easy deployment via script or Docker.
@@ -495,7 +495,7 @@
 ## 9001/copyparty
 
 > [!info]
-> ⭐ 47,648 · Python · 2026-12-06  
+> ⭐ 47,652 · Python · 2026-12-06  
 > [GitHub](https://github.com/9001/copyparty) · [Website](https://copyparty.eu/)  
 > `#File Server` `#Multi-Protocol` `#Resumable Uploads` `#copyparty` `#file-server` `#file-sharing` `#file-upload-server` `#ftp-server` `#nas-frontend` `#tftp-server` `#webdav-server` 
 > Copyparty is a portable file server featuring accelerated resumable uploads, deduplication, and support for WebDAV, SFTP, FTP, TFTP, plus media indexing, thumbnails, and zeroconf—all accessible via any web browser with minimal Python dependency.
@@ -515,7 +515,7 @@
 ## OI-wiki/OI-wiki
 
 > [!info]
-> ⭐ 27,337 · TypeScript · 2026-12-15  
+> ⭐ 27,340 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/OI-wiki/OI-wiki) · [Website](https://oi-wiki.org)  
 > `#Algorithms` `#Competitive Programming` `#Knowledge Base` `#acm-icpc` `#acm-icpc-handbook` `#algorithms` `#competitive-programming` `#data-structures` `#hacktoberfest` `#icpc` `#icpc-handbook` `#icpc-training` `#oi` `#oi-handbook` `#oi-training` 
 > OI Wiki is a free, open, and continuously updated knowledge hub for competitive programming, covering algorithms, data structures, and contest strategies. Built with MkDocs, it supports local deployment and mirrors. It encourages community contributions and remains non-commercial.
@@ -535,7 +535,7 @@
 ## aaa1115910/bv
 
 > [!info]
-> ⭐ 3,945 · Kotlin · 2025-12-08  
+> ⭐ 3,944 · Kotlin · 2025-12-08  
 > [GitHub](https://github.com/aaa1115910/bv)  
 > `#Bilibili Client` `#Jetpack Compose` `#移动端应用` 
 > BV is a third-party Bilibili Android app built with Jetpack Compose, supporting mobile and TV platforms. It features intentionally poor UX, extreme lag, and unconventional design, with minimalist code focused on functionality over polish.
@@ -555,7 +555,7 @@
 ## k4yt3x/video2x
 
 > [!info]
-> ⭐ 23,130 · C++ · 2026-03-07  
+> ⭐ 23,136 · C++ · 2026-03-07  
 > [GitHub](https://github.com/k4yt3x/video2x) · [Website](https://docs.video2x.org)  
 > `#AI Super-Resolution` `#Cross-Platform Tool` `#Machine Learning Framework` `#Video Enhancement` `#anime4k` `#frame-interpolation` `#machine-learning` `#neural-networks` `#realcugan` `#realesrgan` `#rife` `#super-resoluion` `#upscale-video` `#vulkan` 
 > Video2X is a machine learning-based framework for video super-resolution and frame interpolation, supporting models like Anime4K, Real-ESRGAN, and RIFE. Rewritten in C/C++ for high performance, it offers cross-platform support (Windows/Linux), Vulkan acceleration, and includes a user-friendly GUI with installer for easy setup.
@@ -604,7 +604,7 @@
 ## codexu/note-gen
 
 > [!info]
-> ⭐ 13,130 · TypeScript · 2026-12-14  
+> ⭐ 13,130 · TypeScript · 2026-12-16  
 > [GitHub](https://github.com/codexu/note-gen) · [Website](https://notegen.top)  
 > `#AI 智能体` `#Knowledge Management` `#Markdown` `#agent` `#ai-notes` `#knowledge-base` `#knowledge-management` `#llm` `#local-first` `#markdown` `#markdown-editor` `#mcp` `#nextjs` `#note-taking` `#open-source` `#personal-knowledge-management` `#rag` `#tauri` `#webdav` 
 > NoteGen is a cross-platform Markdown AI note-taking application that leverages AI to bridge recording and writing, transforming fragmented knowledge into structured, readable notes. It features native Markdown storage, out-of-the-box RAG, MCP integration, and intelligent agents for automated processing, offering a lightweight, free, and ad-free experience across devices for knowledge management and content creation.
@@ -634,7 +634,7 @@
 ## BewlyBewly/BewlyBewly
 
 > [!info]
-> ⭐ 8,727 · Vue · 2025-02-26  
+> ⭐ 8,726 · Vue · 2025-02-26  
 > [GitHub](https://github.com/BewlyBewly/BewlyBewly) · [Website](https://chromewebstore.google.com/detail/bewlybewly/bbbiejemhfihiooipfcjmjmbfdmobobp)  
 > `#Bilibili` `#Interface Optimization` `#UI Beautification` `#浏览器插件` `#bilibili` `#browser-extension` `#chrome-extension` `#dark-mode` `#dark-theme` 
 > BewlyBewly is a browser extension for Bilibili that redesigns the platform's UI by drawing inspiration from YouTube, Vision OS, and iOS, enhancing visual appeal and usability. Built with the vitesse-webext template, it supports Chrome, Edge, and Firefox, offering dark mode adaptation and homepage layout improvements focused on aesthetics rather than functional enhancements.
@@ -644,7 +644,7 @@
 ## x1xhlol/system-prompts-and-models-of-ai-tools
 
 > [!info]
-> ⭐ 145,191 · N/A · 2026-10-12  
+> ⭐ 145,198 · N/A · 2026-10-12  
 > [GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)  
 > `#AI Coding Agents` `#Development Tool Architecture` `#System Prompt Engineering` `#ai` `#bolt` `#cluely` `#copilot` `#cursor` `#cursorai` `#devin` `#github-copilot` `#lovable` `#open-source` `#perplexity` `#replit` `#system-prompts` `#trae` `#trae-ai` `#trae-ide` `#v0` `#vscode` `#windsurf` `#windsurf-ai` 
 > This repository contains over 30,000 lines of insights into system prompts, internal tools, and AI models of major AI coding agents (e.g., Claude Code, Cursor, Devin AI), offering deep technical analysis of their architecture, functionality, and design principles for developers seeking to understand and leverage AI-powered development tools.
@@ -654,7 +654,7 @@
 ## rubickCenter/rubick
 
 > [!info]
-> ⭐ 10,068 · TypeScript · 2026-01-14  
+> ⭐ 10,066 · TypeScript · 2026-01-14  
 > [GitHub](https://github.com/rubickCenter/rubick) · [Website](https://rubickcenter.github.io/docs)  
 > `#Electron` `#Plugin Architecture` `#Productivity Tool` `#cross-platform` `#desktop-app` `#electron` `#javascript` `#macos` `#toolkit` `#utools` `#windows` 
 > Rubick is an Electron-based open-source desktop toolbox enabling lightweight plugin ecosystem via npm packages, featuring secure multi-device sync via WebDAV, system app/file launching, plugin marketplace, and enterprise intranet deployment with cross-platform support.
@@ -664,7 +664,7 @@
 ## taojy123/KeymouseGo
 
 > [!info]
-> ⭐ 10,704 · Python · 2026-11-23  
+> ⭐ 10,705 · Python · 2026-11-23  
 > [GitHub](https://github.com/taojy123/KeymouseGo) · [Website](http://taojy123.github.io/KeymouseGo)  
 > `#Automation Tool` `#CrossPlatform` `#Python` `#Script Recording` `#automate` `#keyboard` `#mouse` `#python` `#simulation` 
 > KeymouseGo is a cross-platform mouse and keyboard automation tool written in Python, similar to Keymacro, enabling users to record and replay mouse/keyboard actions. It supports GUI and CLI modes, runs on Windows, Linux, and macOS, and is ideal for automating repetitive tasks with customizable delays and loop counts.
@@ -674,7 +674,7 @@
 ## Huibq/keep-alive
 
 > [!info]
-> ⭐ 7,976 · JavaScript · 2026-01-21  
+> ⭐ 7,978 · JavaScript · 2026-01-21  
 > [GitHub](https://github.com/Huibq/keep-alive) · [Website](https://lxmusicapi.onrender.com)  
 > `#Music Streaming` `#Online Listening` `#Third-party Sources` 
 > This repository provides third-party audio sources for LxMusic and MusicFree apps, supporting up to 320k audio quality for online streaming. Users can integrate CDN-hosted source links directly into the apps while adhering to usage guidelines to prevent IP bans.
@@ -694,7 +694,7 @@
 ## luckjiawei/frpc-desktop
 
 > [!info]
-> ⭐ 7,019 · Rust · 2026-12-15  
+> ⭐ 7,018 · Rust · 2026-12-15  
 > [GitHub](https://github.com/luckjiawei/frpc-desktop) · [Website](https://jwinks.com/p/frp/)  
 > `#Cross-Platform Desktop App` `#FRP Client` `#Intranet Penetration` `#desktop` `#electron` `#frp` `#frp-desktop` `#frp-linux` `#frp-macos` `#frp-window` `#frpc` `#javascript` `#tailwindcss` `#typescript` `#vite` `#vue` 
 > Frpc-Desktop is a cross-platform desktop client for FRP with visual configuration interface, simplifying intranet penetration setup. It supports all frp versions, auto-start, multi-user management, batch port configuration, protocol support (TCP/UDP/STCP/XTCP), and one-click config import/export, significantly lowering the barrier to entry for frp usage.
@@ -704,7 +704,7 @@
 ## pagefaultgames/pokerogue
 
 > [!info]
-> ⭐ 5,972 · TypeScript · 2026-12-15  
+> ⭐ 5,971 · TypeScript · 2026-12-15  
 > [GitHub](https://github.com/pagefaultgames/pokerogue) · [Website](https://pokerogue.net)  
 > `#Browser Game` `#Game Development` `#Roguelite` `#indie-game` `#open-source` `#pokemon` `#pokerogue` `#typescript` 
 > PokéRogue is a browser-based Pokémon fangame inspired by the roguelite genre, featuring endless battles, stacking items, diverse biome exploration, and trainer/boss fights. Built with TypeScript, it includes comprehensive test coverage, Biome linting, and active community support via Discord. Fully open for local development and contributions.
@@ -754,7 +754,7 @@
 ## doocs/leetcode
 
 > [!info]
-> ⭐ 36,817 · Java · 2026-12-16  
+> ⭐ 36,820 · Java · 2026-12-16  
 > [GitHub](https://github.com/doocs/leetcode) · [Website](https://leetcode.doocs.org)  
 > `#Algorithm Practice` `#Interview Preparation` `#Multi-Language Solutions` `#algorithms` `#cpp` `#csharp` `#golang` `#java` `#javascript` `#leetcode` `#python3` 
 > This repository offers comprehensive solutions to LeetCode, Jianzhi Offer, and other classic algorithm problems in multiple programming languages including Python, Java, C++, Go, TypeScript, and Rust. It covers core algorithms, data structures, and specialized practice tracks to enhance algorithmic problem-solving skills and prepare for technical interviews.
