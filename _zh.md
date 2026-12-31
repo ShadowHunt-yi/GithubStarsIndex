@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-30 23:48 UTC · Total: 78
+> Updated: 2026-12-31 23:40 UTC · Total: 78
 
 ---
 
@@ -99,7 +99,7 @@
 ## t8y2/dbx
 
 > [!info]
-> ⭐ 35,288 · Rust · 2026-12-30  
+> ⭐ 35,577 · Rust · 2026-12-31  
 > [GitHub](https://github.com/t8y2/dbx) · [Website](https://dbxio.com)  
 > `#ai` `#cli` `#clickhouse` `#database` `#database-client` `#database-management` `#docker` `#gui` `#mcp` `#mongodb` `#mysql` `#postgresql` `#redis` `#rust` `#sql-server` `#sqlite` `#tauri` `#vue` 
 > 生成失败
@@ -109,7 +109,7 @@
 ## CodeEditApp/CodeEdit
 
 > [!info]
-> ⭐ 23,172 · Swift · 2026-10-17  
+> ⭐ 23,170 · Swift · 2026-10-17  
 > [GitHub](https://github.com/CodeEditApp/CodeEdit) · [Website](https://codeedit.app)  
 > `#app` `#appkit` `#apple` `#code` `#code-edit` `#code-editor` `#editor` `#ide` `#ios` `#mac` `#macos` `#open-source` `#swift` `#swiftui` `#xcode` 
 > 生成失败
@@ -119,7 +119,7 @@
 ## QingYunA/answer-me-with-html
 
 > [!info]
-> ⭐ 7,227 · JavaScript · 2026-12-30  
+> ⭐ 7,239 · JavaScript · 2026-12-30  
 > [GitHub](https://github.com/QingYunA/answer-me-with-html) · [Website](https://answer-me-with-html.com/)  
 > `#agent-skill` `#ai-agent` `#claude-code` `#claude-code-skill` `#claude-skill` `#claude-skills` `#cli` `#diagram` `#dsh-plugin` `#explainer` `#html` `#llm` `#ste100` 
 > 生成失败
@@ -129,7 +129,7 @@
 ## Lin-arm/GKD_subscription
 
 > [!info]
-> ⭐ 8,590 · TypeScript · 2026-12-30  
+> ⭐ 8,611 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/Lin-arm/GKD_subscription)  
 > `#ad` `#gkd` `#gkd-subscription` `#subscription` 
 > 生成失败
@@ -139,7 +139,7 @@
 ## vastsa/PI-Desktop
 
 > [!info]
-> ⭐ 8,824 · TypeScript · 2026-12-30  
+> ⭐ 8,836 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/vastsa/PI-Desktop) · [Website](https://www.aiuo.net)  
 > `#ai-agent` `#coding-agent` `#desktop-app` `#electron` `#global` `#i18n` `#local-first` `#mcp` `#pi` `#pi-agent` `#pi-desktop` `#plugins` `#react` `#rust` `#typescript` 
 > 生成失败
@@ -159,7 +159,7 @@
 ## anywhere-labs/dsh-desktop
 
 > [!info]
-> ⭐ 38,399 · TypeScript · 2026-12-30  
+> ⭐ 38,423 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/anywhere-labs/dsh-desktop) · [Website](https://dshdesktop.cn)  
 > `#cordis` `#cordis-plugin` `#deepseek` `#deepseek-harness` `#desktop` `#dsh` `#dsh-plugin` `#dsh-plugin-desktop` 
 > 生成失败
@@ -169,7 +169,7 @@
 ## deepseek-ai/deepseek-harness
 
 > [!info]
-> ⭐ 302,985 · TypeScript · 2026-12-29  
+> ⭐ 303,391 · TypeScript · 2026-12-29  
 > [GitHub](https://github.com/deepseek-ai/deepseek-harness) · [Website](https://deepseek.com/harness)  
 > `#ai-agents` `#cordis` `#dsh` `#dsh-plugin` 
 > 生成失败
@@ -179,7 +179,7 @@
 ## Loyalsoldier/clash-rules
 
 > [!info]
-> ⭐ 29,924 · N/A · 2026-12-30  
+> ⭐ 29,936 · N/A · 2026-12-31  
 > [GitHub](https://github.com/Loyalsoldier/clash-rules)  
 > `#Clash Premium` `#网络代理` `#规则集` `#adblock` `#adguard` `#anticensorship` `#chinalist` `#clash` `#dnsmasq` `#easylist` `#geosite` `#gfw` `#gfwlist` `#proxy` `#routing` `#shadowsocks` `#ss` `#ssr` `#surge` `#v2ray` 
 > 本项目提供专为 Clash Premium 内核设计的规则集（RULE-SET），涵盖直连、代理和广告拦截域名列表，兼容 ClashX Pro、Clash for Windows 等主流客户端。规则数据源自 v2ray-rules-dat、domain-list-community 等权威源，每日自动更新，支持中国大陆 IP 地址识别，适用于科学上网与网络流量精细化管控。
@@ -189,7 +189,7 @@
 ## tirth8205/code-review-graph
 
 > [!info]
-> ⭐ 33,340 · Python · 2026-12-30  
+> ⭐ 33,349 · Python · 2026-12-31  
 > [GitHub](https://github.com/tirth8205/code-review-graph) · [Website](https://code-review-graph.com)  
 > `#ai-coding` `#claude` `#claude-code` `#code-review` `#graphrag` `#incremental` `#knowledge-graph` `#llm` `#mcp` `#python` `#static-analysis` `#tree-sitter` 
 > 生成失败
@@ -199,7 +199,7 @@
 ## bojieli/ai-agent-book
 
 > [!info]
-> ⭐ 62,585 · Python · 2026-12-16  
+> ⭐ 62,640 · Python · 2026-12-16  
 > [GitHub](https://github.com/bojieli/ai-agent-book)  
 > `#agent` `#agent-memory` `#ai-agent` `#book` `#coding-agent` `#context-engineering` `#large-language-models` `#llm` `#mcp` `#multi-agent` `#multimodal` `#rag` `#reinforcement-learning` 
 > 生成失败
@@ -228,7 +228,7 @@
 ## microsoft/ai-agents-for-beginners
 
 > [!info]
-> ⭐ 84,485 · Jupyter Notebook · 2026-12-19  
+> ⭐ 84,559 · Jupyter Notebook · 2026-12-31  
 > [GitHub](https://github.com/microsoft/ai-agents-for-beginners) · [Website](https://aka.ms/ai-agents-beginners)  
 > `#AI智能体` `#提示工程` `#教育课程` `#agentic-ai` `#agentic-framework` `#agentic-rag` `#ai-agents` `#ai-agents-framework` `#autogen` `#foundry` `#foundry-local` `#generative-ai` `#microsoft-foundry` `#semantic-kernel` 
 > 微软推出的AI智能体入门课程，包含12个结构化学习模块，涵盖从基础概念到实际开发的完整路径。课程采用多语言支持（50+语种），提供实践导向的教学内容，帮助开发者快速掌握构建自主AI代理的核心技能，适用于教育、自动化和智能系统开发场景。
@@ -257,7 +257,7 @@
 ## datawhalechina/happy-llm
 
 > [!info]
-> ⭐ 35,537 · Jupyter Notebook · 2026-12-28  
+> ⭐ 35,548 · Jupyter Notebook · 2026-12-28  
 > [GitHub](https://github.com/datawhalechina/happy-llm) · [Website](https://datawhalechina.github.io/happy-llm/)  
 > `#AI大模型` `#模型训练` `#深度学习` `#agent` `#llm` `#rag` 
 > 《Happy-LLM》是Datawhale开源的免费系统性教程，深入讲解大语言模型核心原理与训练实践。内容涵盖NLP基础、Transformer架构、预训练模型、LLM训练流程及RAG/Agent应用，并提供LLaMA2模型从零搭建与训练的完整代码实现，适合希望掌握LLM底层机制的开发者。
@@ -267,7 +267,7 @@
 ## iblogc/GithubStarsIndex
 
 > [!info]
-> ⭐ 84 · Python · 2026-12-30  
+> ⭐ 84 · Python · 2026-12-31  
 > [GitHub](https://github.com/iblogc/GithubStarsIndex) · [Website](https://stars.iblogc.com)  
 > `#AI智能体` `#数据归档` `#知识管理` `#自动化工具` 
 > 自动抓取 GitHub Stars 仓库，通过 AI 生成智能摘要与技术标签，支持增量更新、并发处理、标签归一化，并可选同步至 Obsidian 或部署为 GitHub Pages 静态搜索页，实现个人技术资产的高效管理与检索。
@@ -287,7 +287,7 @@
 ## mintlify/starter
 
 > [!info]
-> ⭐ 1,961 · MDX · 2026-12-08  
+> ⭐ 1,962 · MDX · 2026-12-08  
 > [GitHub](https://github.com/mintlify/starter) · [Website](https://starter.mintlify.com)  
 > `#AI辅助写作` `#Mintlify` `#快速部署` `#文档工具` 
 > Mintlify Starter Kit 是一个快速搭建文档站点的模板，提供指南页、导航、API 参考等完整示例，支持本地预览与自动部署。集成 AI 辅助写作功能，可通过 CLI 工具一键安装 Mintlify 技能，提升文档编写效率与一致性。
@@ -297,7 +297,7 @@
 ## calderbuild/MeetSpot
 
 > [!info]
-> ⭐ 541 · Python · 2026-12-14  
+> ⭐ 541 · Python · 2026-12-31  
 > [GitHub](https://github.com/calderbuild/MeetSpot) · [Website](https://meetspot-irq2.onrender.com/)  
 > `#AI智能体` `#会议规划` `#地理定位` `#ai-agent` `#calder` `#calderbuild` `#commute-optimization` `#electron` `#fair-meeting-spot` `#fastapi` `#geolocation` `#llm` `#location-recommendation` `#meeting-point` `#meetspot` `#meetup` `#multi-agent` `#python` 
 > MeetSpot 是一个智能会议地点推荐 AI 代理系统，通过计算所有参与者的地理中心并运用 AI 多因素评分，为多人会议寻找公平、便利且受喜爱的会面地点。系统采用自主决策架构，根据请求复杂度在规则模式（快速确定性匹配）和智能代理模式（LLM增强推理）间动态切换，提供可解释的链式思考结果。
@@ -317,7 +317,7 @@
 ## oomol-lab/pdf-craft
 
 > [!info]
-> ⭐ 6,974 · Python · 2026-12-30  
+> ⭐ 6,978 · Python · 2026-12-30  
 > [GitHub](https://github.com/oomol-lab/pdf-craft) · [Website](https://pdfcraft.ai)  
 > `#DeepSeek OCR` `#PDF转换` `#文档处理` `#book-digitization` `#deepseek-ocr` `#deepseek-ocr-2` `#document` `#document-processing` `#ebook` `#epub` `#epub-translation` `#markdown` `#ocr` `#pdf` `#pdf-converter` `#pdf-parser` `#pdf-to-epub` `#pdf-to-markdown` `#pdf-translation` `#python` `#scanned-pdf` `#text-extraction` `#translation` 
 > PDF Craft 是一款专注于将扫描版书籍 PDF 转换为多种格式（如 Markdown、EPUB）的工具，基于 DeepSeek OCR 实现高精度文档识别，支持表格、公式等复杂内容解析，本地运行无需网络，自动提取正文并过滤干扰元素，同时生成目录结构，保持内容完整性。
@@ -327,7 +327,7 @@
 ## ZToolsCenter/ZTools
 
 > [!info]
-> ⭐ 4,305 · TypeScript · 2026-12-29  
+> ⭐ 4,310 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/ZToolsCenter/ZTools)  
 > `#Electron` `#应用启动器` `#生产力工具` 
 > ZTools 是 uTools 的开源实现，提供高性能应用启动器与插件平台，支持 macOS 和 Windows。具备拼音搜索、正则匹配、剪贴板管理、主题定制等功能，采用 LMDB 数据库与 Electron 38.5 技术栈，支持插件市场、应用内更新及跨平台开发，为生产力工具提供统一体验。
@@ -337,7 +337,7 @@
 ## mtvpls/MoonTVPlus
 
 > [!info]
-> ⭐ 4,085 · TypeScript · 2026-12-28  
+> ⭐ 4,091 · TypeScript · 2026-12-28  
 > [GitHub](https://github.com/mtvpls/MoonTVPlus)  
 > `#WebGPU` `#弹幕系统` `#影视聚合` 
 > MoonTVPlus 是基于 MoonTV v100 二次开发的影视聚合播放器增强版，新增外部播放器支持、WebGPU 视频超分、弹幕系统、豆瓣评论抓取、观影室及私人影库等功能，提供沉浸式观影体验。
@@ -347,7 +347,7 @@
 ## nexmoe/VidBee
 
 > [!info]
-> ⭐ 11,378 · TypeScript · 2026-12-24  
+> ⭐ 11,382 · TypeScript · 2026-12-24  
 > [GitHub](https://github.com/nexmoe/VidBee) · [Website](https://vidbee.org)  
 > `#RSS自动化` `#yt-dlp` `#视频下载` `#ai-summary` `#audio-downloader` `#audio-transcription` `#cross-platform` `#downloader` `#electron` `#facebook` `#media-library` `#rss` `#speaker-diarization` `#speech-to-text` `#subtitles` `#tiktok` `#transcription` `#twitter` `#video-downloader` `#video-transcription` `#whisper` `#youtube` `#yt-dlp` 
 > VidBee 是一款现代化的开源视频下载工具，基于 Electron 和 yt-dlp 技术栈，支持从全球 1000+ 网站下载视频与音频。其核心亮点包括简洁直观的界面设计、强大的下载队列管理、实时进度追踪，以及 RSS 自动订阅功能，可无人值守下载新内容，适用于 YouTube、TikTok、Instagram 等主流平台。
@@ -367,7 +367,7 @@
 ## aigem/CFr2-webdav
 
 > [!info]
-> ⭐ 227 · TypeScript · 2024-09-20  
+> ⭐ 228 · TypeScript · 2024-09-20  
 > [GitHub](https://github.com/aigem/CFr2-webdav)  
 > `#WebDAV协议` `#云存储` `#无服务器架构` `#cloudflare` `#cloudflare-workers` `#free` `#javascript` `#r2` `#s3` `#s3-bucket` `#typescript` `#webdav` `#webdav-client` `#webdav-server` 
 > 该项目基于 Cloudflare Workers 和 R2 构建了一个完全兼容 WebDAV 协议的私有网盘服务，支持文件上传、下载、删除、移动及目录管理，无需服务器运维，利用 R2 免费额度实现低成本个人云存储解决方案。
@@ -377,7 +377,7 @@
 ## XIU2/TrackersListCollection
 
 > [!info]
-> ⭐ 32,609 · N/A · 2026-12-30  
+> ⭐ 32,617 · N/A · 2026-12-31  
 > [GitHub](https://github.com/XIU2/TrackersListCollection) · [Website](https://trackerslist.com)  
 > `#Aria2` `#BT下载` `#Tracker列表` `#网络加速` `#aria2` `#aria2-format-tracker` `#bittorrent` `#bittorrent-trackers` `#qbittorrent` `#torrent` `#torrent-tracker` `#tracker` `#trackers` `#trackerslist` `#utorrent` 
 > 该仓库每日更新热门 BitTorrent Tracker 列表，提供最佳、全部、HTTP(S) 及非 HTTP 四类 tracker 文件，支持 Aria2 等客户端直接配置使用，显著提升 BT 下载速度与连接效率，适用于 BitTorrent 用户优化网络性能。
@@ -387,7 +387,7 @@
 ## jdx/mise
 
 > [!info]
-> ⭐ 37,631 · Rust · 2026-12-30  
+> ⭐ 37,658 · Rust · 2026-12-31  
 > [GitHub](https://github.com/jdx/mise) · [Website](https://mise.jdx.dev)  
 > `#任务自动化` `#开发工具管理` `#环境变量配置` 
 > mise 是一个现代化的开发环境管理工具，集版本管理、环境变量配置和任务执行于一体。它支持多语言工具链（如 Node.js、Python、Go 等）的版本切换，通过项目级配置自动加载环境变量，并提供类似 Make 的任务运行功能，极大提升开发效率与一致性。
@@ -417,7 +417,7 @@
 ## samqin123/MoonTV
 
 > [!info]
-> ⭐ 2,178 · TypeScript · 2026-11-12  
+> ⭐ 2,179 · TypeScript · 2026-11-12  
 > [GitHub](https://github.com/samqin123/MoonTV)  
 > `#Next.js` `#PWA应用` `#多端同步` `#影视聚合` 
 > MoonTV 是一款基于 Next.js 14 + TypeScript + Tailwind CSS 构建的跨平台影视聚合播放器，支持多源搜索、HLS/ArtPlayer 在线播放、收藏与播放记录同步，兼容 Vercel、Docker 及 Cloudflare 部署，提供 PWA 桌面端体验与智能去广告功能。
@@ -455,7 +455,7 @@
 ## jingyaogong/minimind
 
 > [!info]
-> ⭐ 78,108 · Python · 2026-12-17  
+> ⭐ 78,154 · Python · 2026-12-17  
 > [GitHub](https://github.com/jingyaogong/minimind) · [Website](https://jingyaogong.github.io/minimind)  
 > `#AI大模型` `#PyTorch` `#从零训练` `#轻量级LLM` `#artificial-intelligence` `#large-language-model` 
 > MiniMind 是一个从零开始训练的超轻量级大语言模型，仅需26M参数和2小时训练时间，成本低至3元。项目开源了完整的训练流程代码，包括预训练、SFT、LoRA、DPO、PPO/GRPO强化学习等，并实现原生PyTorch重构。支持多模态扩展（MiniMind-V），适合个人GPU快速复现，是理解LLM底层机制的入门级教程。
@@ -475,7 +475,7 @@
 ## MatrixSeven/file-transfer-go
 
 > [!info]
-> ⭐ 5,239 · TypeScript · 2026-12-30  
+> ⭐ 5,238 · TypeScript · 2026-12-30  
 > [GitHub](https://github.com/MatrixSeven/file-transfer-go) · [Website](https://transfer.52python.cn)  
 > `#P2P直连` `#WebRTC` `#文件传输` 
 > 基于Go/React和WebRTC的端到端P2P文件传输工具，支持文件、文字传输及桌面共享，数据直连不经过服务器，具备端到端加密、响应式设计和Docker一键部署能力。
@@ -495,7 +495,7 @@
 ## 9001/copyparty
 
 > [!info]
-> ⭐ 47,813 · Python · 2026-12-06  
+> ⭐ 47,817 · Python · 2026-12-06  
 > [GitHub](https://github.com/9001/copyparty) · [Website](https://copyparty.eu/)  
 > `#多协议支持` `#文件服务器` `#断点续传` `#copyparty` `#file-server` `#file-sharing` `#file-upload-server` `#ftp-server` `#nas-frontend` `#tftp-server` `#webdav-server` 
 > copyparty 是一款便携式文件服务器，支持高速断点续传、去重、WebDAV、SFTP、FTP、TFTP 等多种协议，集成媒体索引、缩略图生成等功能，可通过任意浏览器访问，仅需 Python 环境即可运行。
@@ -515,7 +515,7 @@
 ## OI-wiki/OI-wiki
 
 > [!info]
-> ⭐ 27,396 · TypeScript · 2026-12-30  
+> ⭐ 27,397 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/OI-wiki/OI-wiki) · [Website](https://oi-wiki.org)  
 > `#知识库` `#算法` `#编程竞赛` `#acm-icpc` `#acm-icpc-handbook` `#algorithms` `#competitive-programming` `#data-structures` `#hacktoberfest` `#icpc` `#icpc-handbook` `#icpc-training` `#oi` `#oi-handbook` `#oi-training` 
 > OI Wiki 是一个免费开放的编程竞赛知识整合站点，涵盖算法、数据结构、竞赛技巧等内容，采用 MkDocs 构建，支持本地部署与镜像访问，鼓励社区协作完善内容，保持非商业化独立性质。
@@ -535,7 +535,7 @@
 ## aaa1115910/bv
 
 > [!info]
-> ⭐ 3,951 · Kotlin · 2025-12-08  
+> ⭐ 3,952 · Kotlin · 2025-12-08  
 > [GitHub](https://github.com/aaa1115910/bv)  
 > `#Jetpack Compose` `#哔哩哔哩客户端` `#移动应用` 
 > BV 是一款基于 Jetpack Compose 开发的哔哩哔哩第三方 Android 应用，支持移动端与 TV 端，主打反人类设计与极致卡顿体验，代码风格随意，适合追求独特交互体验的用户。
@@ -555,7 +555,7 @@
 ## k4yt3x/video2x
 
 > [!info]
-> ⭐ 23,350 · C++ · 2026-03-07  
+> ⭐ 23,366 · C++ · 2026-03-07  
 > [GitHub](https://github.com/k4yt3x/video2x) · [Website](https://docs.video2x.org)  
 > `#AI超分辨率` `#机器学习框架` `#视频增强` `#跨平台工具` `#anime4k` `#frame-interpolation` `#machine-learning` `#neural-networks` `#realcugan` `#realesrgan` `#rife` `#super-resoluion` `#upscale-video` `#vulkan` 
 > Video2X 是基于机器学习的视频超分辨率与帧插值框架，支持 Anime4K、Real-ESRGAN 和 RIFE 模型，采用 C/C++ 重构实现高性能处理。提供跨平台支持（Windows/Linux），集成 Vulkan 加速，具备 GUI 界面与一键安装程序，显著提升画质并降低使用门槛。
@@ -594,7 +594,7 @@
 ## beilunyang/moemail
 
 > [!info]
-> ⭐ 2,866 · TypeScript · 2026-08-29  
+> ⭐ 2,867 · TypeScript · 2026-08-29  
 > [GitHub](https://github.com/beilunyang/moemail) · [Website](https://moemail.app)  
 > `#Cloudflare` `#临时邮箱` `#隐私保护` `#ai-agents` `#cloudflare` `#cloudflare-workers` `#disposable-email` `#email` `#mcp` `#model-context-protocol` `#temp-email` `#temp-mail` `#temporary-email` 
 > MoeMail 是一个基于 Next.js 和 Cloudflare 技术栈构建的可爱临时邮箱服务，提供隐私保护、实时邮件接收、灵活有效期设置、主题切换、PWA 支持等功能，支持自建部署、邮件发送、Webhook 通知及 OpenAPI 访问，界面简洁友好，适合个人或团队使用。
@@ -634,7 +634,7 @@
 ## BewlyBewly/BewlyBewly
 
 > [!info]
-> ⭐ 8,709 · Vue · 2025-02-26  
+> ⭐ 8,707 · Vue · 2025-02-26  
 > [GitHub](https://github.com/BewlyBewly/BewlyBewly) · [Website](https://chromewebstore.google.com/detail/bewlybewly/bbbiejemhfihiooipfcjmjmbfdmobobp)  
 > `#UI美化` `#哔哩哔哩` `#浏览器插件` `#界面优化` `#bilibili` `#browser-extension` `#chrome-extension` `#dark-mode` `#dark-theme` 
 > BewlyBewly 是一款针对哔哩哔哩的浏览器扩展，通过借鉴 YouTube、Vision OS 和 iOS 的设计理念，重新设计 Bilibili 的 UI 界面，提升视觉体验和用户友好度。项目基于 vitesse-webext 模板开发，支持 Chrome、Edge 和 Firefox 浏览器，提供深色模式适配和主页布局优化，注重界面美观而非功能增强。
@@ -644,7 +644,7 @@
 ## x1xhlol/system-prompts-and-models-of-ai-tools
 
 > [!info]
-> ⭐ 145,320 · N/A · 2026-10-12  
+> ⭐ 145,325 · N/A · 2026-10-12  
 > [GitHub](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)  
 > `#AI编程助手` `#开发工具架构` `#系统提示工程` `#ai` `#bolt` `#cluely` `#copilot` `#cursor` `#cursorai` `#devin` `#github-copilot` `#lovable` `#open-source` `#perplexity` `#replit` `#system-prompts` `#trae` `#trae-ai` `#trae-ide` `#v0` `#vscode` `#windsurf` `#windsurf-ai` 
 > 该仓库汇集了30,000+行关于主流AI编程工具（如Claude Code、Cursor、Devin AI等）的系统提示、内部工具和模型架构的深度解析，涵盖其设计理念、功能实现与技术细节，为开发者提供全面的AI编程助手技术洞察与最佳实践参考。
@@ -654,7 +654,7 @@
 ## rubickCenter/rubick
 
 > [!info]
-> ⭐ 10,050 · TypeScript · 2026-01-14  
+> ⭐ 10,049 · TypeScript · 2026-01-14  
 > [GitHub](https://github.com/rubickCenter/rubick) · [Website](https://rubickcenter.github.io/docs)  
 > `#Electron` `#插件化架构` `#效率工具` `#cross-platform` `#desktop-app` `#electron` `#javascript` `#macos` `#toolkit` `#utools` `#windows` 
 > Rubick 是一款基于 Electron 的开源桌面效率工具箱，采用 npm 插件机制实现轻量化扩展，支持 WebDAV 多端数据同步保障安全，内置系统应用搜索、插件市场及企业级内网部署能力，提供跨平台快速启动与高度可定制化体验。
@@ -664,7 +664,7 @@
 ## taojy123/KeymouseGo
 
 > [!info]
-> ⭐ 10,725 · Python · 2026-12-24  
+> ⭐ 10,724 · Python · 2026-12-24  
 > [GitHub](https://github.com/taojy123/KeymouseGo) · [Website](http://taojy123.github.io/KeymouseGo)  
 > `#Python` `#脚本录制` `#自动化工具` `#跨平台` `#automate` `#keyboard` `#mouse` `#python` `#simulation` 
 > KeymouseGo 是一款基于 Python 的跨平台鼠标键盘自动化工具，类似按键精灵，支持录制用户操作并重复执行。适用于 Windows、Linux 和 macOS，提供图形界面和命令行两种使用方式，支持热键控制、脚本循环执行及自定义延迟，适合处理重复性操作任务。
@@ -674,7 +674,7 @@
 ## Huibq/keep-alive
 
 > [!info]
-> ⭐ 8,060 · JavaScript · 2026-01-21  
+> ⭐ 8,068 · JavaScript · 2026-01-21  
 > [GitHub](https://github.com/Huibq/keep-alive) · [Website](https://lxmusicapi.onrender.com)  
 > `#在线试听` `#第三方音源` `#音乐流媒体` 
 > 该仓库提供洛雪音乐和MusicFree两款音乐应用的第三方音源支持，最高支持320k音质，适用于在线试听场景。通过CDN加速的音源链接，用户可直接集成到应用中，但需遵守规范使用以避免IP封禁。
@@ -684,7 +684,7 @@
 ## yonggekkk/Cloudflare-vless-trojan
 
 > [!info]
-> ⭐ 16,971 · JavaScript · 2026-12-04  
+> ⭐ 16,976 · JavaScript · 2026-12-04  
 > [GitHub](https://github.com/yonggekkk/Cloudflare-vless-trojan) · [Website](https://ygkkk.blogspot.com/2023/07/cfworkers-vless.html)  
 > `#Cloudflare Workers` `#ECH-TLS加密` `#Vless/Trojan协议` `#网络代理` `#argo` `#cdn` `#clash-meta` `#cloudflare` `#cloudflare-pages` `#cloudflare-workers` `#ech` `#http` `#nat64` `#reality` `#sing-box` `#socks5` `#trojan` `#vless` `#xray` `#ygkkk` 
 > 本项目提供基于Cloudflare Workers/Pages的代理脚本，支持Vless-ws(tls)、Trojan-ws(tls)协议，兼容Socks5/HTTP本地代理，可选ECH-TLS、普通TLS或无TLS三种加密模式以应对网络封锁。支持单节点、聚合链接及订阅格式输出，内置优选IP自动填充，无需手动维护节点信息，适合软路由等本地化部署场景。
@@ -704,7 +704,7 @@
 ## pagefaultgames/pokerogue
 
 > [!info]
-> ⭐ 5,990 · TypeScript · 2026-12-30  
+> ⭐ 5,990 · TypeScript · 2026-12-31  
 > [GitHub](https://github.com/pagefaultgames/pokerogue) · [Website](https://pokerogue.net)  
 > `#Roguelite` `#浏览器游戏` `#游戏开发` `#indie-game` `#open-source` `#pokemon` `#pokerogue` `#typescript` 
 > PokéRogue 是一款基于浏览器的宝可梦同人游戏，深度融合了 Roguelite 玩法，支持无尽战斗、道具叠加、多生物群落探索及训练师对战。采用 TypeScript 开发，具备完整的测试覆盖与 Biome 代码规范，社区活跃，支持本地部署与协作开发。
@@ -744,7 +744,7 @@
 ## fly8888/cursor_machine_id
 
 > [!info]
-> ⭐ 2,180 · Python · 2025-12-01  
+> ⭐ 2,179 · Python · 2025-12-01  
 > [GitHub](https://github.com/fly8888/cursor_machine_id)  
 > `#编辑器工具` `#设备解锁` `#跨平台` `#配置修改` 
 > 该工具提供跨平台的一键修改 Cursor 编辑器设备 ID 功能，支持 Windows、macOS 和 Linux 系统，可自动备份原配置文件并生成随机设备 ID，解决因设备锁定导致的使用限制问题。
@@ -754,7 +754,7 @@
 ## doocs/leetcode
 
 > [!info]
-> ⭐ 36,849 · Java · 2026-12-30  
+> ⭐ 36,853 · Java · 2026-12-30  
 > [GitHub](https://github.com/doocs/leetcode) · [Website](https://leetcode.doocs.org)  
 > `#多语言实现` `#算法刷题` `#面试准备` `#algorithms` `#cpp` `#csharp` `#golang` `#java` `#javascript` `#leetcode` `#python3` 
 > 本项目提供 LeetCode、剑指 Offer 及《程序员面试金典》等经典算法题的多语言题解，涵盖 Python、Java、C++、Go、TypeScript、Rust 等主流编程语言，支持算法基础、数据结构、专项突破等学习路径，助力算法能力提升与面试准备。
